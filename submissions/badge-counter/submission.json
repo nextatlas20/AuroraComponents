@@ -1,0 +1,6 @@
+{
+  "name": "badge-counter",
+  "owner": "raj.s",
+  "tier": "extension",
+  "summary": "Compact numeric badge with overflow cap."
+}
