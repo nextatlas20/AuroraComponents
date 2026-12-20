@@ -1,0 +1,6 @@
+{
+  "name": "search-input",
+  "owner": "zoe.b",
+  "tier": "core",
+  "summary": "Debounced search field with clear affordance."
+}
