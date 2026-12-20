@@ -1,0 +1,6 @@
+{
+  "name": "toggle-switch",
+  "owner": "kai.n",
+  "tier": "extension",
+  "summary": "Binary switch with optimistic state handling."
+}
