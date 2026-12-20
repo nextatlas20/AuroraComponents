@@ -1,0 +1,6 @@
+{
+  "release": "aurora-2026.06",
+  "policy_version": "2026.06",
+  "accepted": ["accordion-rail", "banner-strip", "chip-group", "drawer-panel", "side-nav", "toast-stack", "toggle-switch"],
+  "returned": ["badge-counter", "field-hint", "grid-gallery", "hero-block", "search-input", "split-view", "tooltip-bubble"]
+}
