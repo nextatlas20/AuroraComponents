@@ -1,0 +1,6 @@
+{
+  "name": "toast-stack",
+  "owner": "amara.d",
+  "tier": "core",
+  "summary": "Stacked transient notifications with timer control."
+}
